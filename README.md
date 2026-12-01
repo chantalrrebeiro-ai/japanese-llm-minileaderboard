@@ -1,2 +1,2 @@
 # japanese-llm-minileaderboard
-.env
+
